@@ -1,79 +1,80 @@
-<h1 align="center">Hi, I'm Surya Mukherjee 👋</h1>
 
-<h3 align="center">
-  Computer Science Engineering Student | Cybersecurity | AI/ML
-</h3>
+Hi, I'm Surya Mukherjee 👋
 
-<p align="center">
-  Building. Securing. Innovating.
-</p>
+Computer Science Engineering Student | Cybersecurity | AI/ML | Software Development
+
+Building. Learning. Innovating. Securing.
 
 ---
 
-## 👨‍💻 About Me
+👨‍💻 About Me
 
-I'm a third-year Computer Science Engineering student specializing in Cyber Security at the Institute of Engineering & Management, Kolkata.
+I'm a third-year Computer Science Engineering student specializing in Cybersecurity at the Institute of Engineering & Management, Kolkata.
 
 - 🔐 Interested in Cybersecurity and Network Security.
-- 💻 Exploring Software Engineering and Backend Development.
-- 🤖 Learning Artificial Intelligence and Machine Learning.
-- 🧠 Strengthening Data Structures and Algorithms.
-- 🚀 Interested in Research, Hackathons and Open Source.
-- 📚 Preparing for GATE CS.
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 💻 Learning Data Structures and Algorithms.
+- ⚙️ Interested in Backend Development and Software Engineering.
+- 🔬 Exploring research and innovative technology projects.
+- 🎯 Working towards becoming a skilled Software Engineer.
 
-## 🛠️ Technical Interests
+---
 
-- *Programming:* C, Java, Python
-- *Cybersecurity:* Network Security, Linux, Digital Forensics
-- *Development:* HTML, CSS, JavaScript, FastAPI
-- *Database:* SQL, Firebase
-- *Tools:* Git, GitHub, VS Code
-- *Currently Exploring:* Docker, Cloud Computing, Machine Learning
+🛠️ Technical Skills
 
-## 🚀 Featured Projects
+Programming Languages
 
-| Project | Description |
-|---|---|
-| TraceX AI | Explainable AI-driven Blockchain Forensics |
-| AI-Driven IDS | Explainable Intrusion Detection System |
-| ChemOracle | AI-powered Chemistry Assistant |
-| AIRWISE+ | AI and IoT-based Air Quality Monitoring |
+"C" (https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+"Java" (https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+"Python" (https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-## 🏆 Achievements
+Tools & Technologies
 
-- NIT Delhi — Build with Bharat 2.0 Semifinalist
-- Brian-o-vate — 3rd Place
-- Samsung Fellowship — ISWDP Cohort 9
+"Git" (https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+"GitHub" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+"Linux" (https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+"VS Code" (https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
-## 🎯 Current Goals
+Areas of Interest
 
-- Master Data Structures and Algorithms.
-- Strengthen Computer Science fundamentals.
-- Build real-world software projects.
-- Explore AI-driven Cybersecurity research.
-- Contribute to Open Source.
+"Cybersecurity" "AI/ML" "DSA" "Backend Development" "Blockchain" "Network Security"
 
-## 🤝 Connect With Me
+---
 
-- LinkedIn: www.linkedin.com/in/surya-mukherjee-00b98b249
-- Email: suryamukherjee814@gmail.com
+🚀 Featured Projects
+
+- TraceX AI — Explainable AI-driven blockchain forensics and illicit transaction detection.
+- AI-Driven Intrusion Detection System — Exploring explainable machine learning for network threat detection and reducing false alarms.
+- AIRWISE+ — An AI and IoT-based air-quality monitoring and alert system.
+- ChemOracle — An AI-assisted chemistry project.
+
+---
+
+🏆 Achievements & Programs
+
+- 🥈 Semifinalist / Top 12 Team — NIT Delhi Build with Bharat 2.0.
+- 🏅 3rd Place — Brian-o-vate.
+- 🎓 Selected for Samsung Fellowship Cohort 9 — India Semiconductor Workforce Development Program.
+
+---
+
+📊 GitHub Statistics
+
+"GitHub Stats" (https://github-readme-stats.vercel.app/api?username=surya-mukherjee04&show_icons=true&theme=tokyonight&hide_border=true)
+
+"Top Languages" (https://github-readme-stats.vercel.app/api/top-langs/?username=surya-mukherjee04&layout=compact&theme=tokyonight&hide_border=true)
+
+"GitHub Streak" (https://streak-stats.demolab.com?user=surya-mukherjee04&theme=tokyonight&hide_border=true)
+
+---
+
+🤝 Connect With Me
+
+- 💼 LinkedIn: www.linkedin.com/in/surya-mukherjee-00b98b249
+- 🐙 GitHub: "@surya-mukherjee04" (https://github.com/surya-mukherjee04)
 
 ---
 
 <p align="center">
-  <b>Learning continuously | Building consistently | Growing every day</b>
-</p>
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=722158&show_icons=true&theme=tokyonight" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=722158&layout=compact&theme=tokyonight" height="165"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=722158&theme=tokyonight"/>
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,java,python,html,css,js,git,github,vscode,linux,firebase,mysql" />
+  <i>"Abhi suraj nahi dooba."</i> ☀️
 </p>
