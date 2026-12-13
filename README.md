@@ -63,3 +63,17 @@ I'm a third-year Computer Science Engineering student specializing in Cyber Secu
 <p align="center">
   <b>Learning continuously | Building consistently | Growing every day</b>
 </p>
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=722158&show_icons=true&theme=tokyonight" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=722158&layout=compact&theme=tokyonight" height="165"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=722158&theme=tokyonight"/>
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,java,python,html,css,js,git,github,vscode,linux,firebase,mysql" />
+</p>
